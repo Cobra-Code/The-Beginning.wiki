@@ -1,0 +1,1 @@
+If you would like to create a wiki for The Beginning Modpack. Contact us at our discord! https://discord.gg/dsMHaUQ
